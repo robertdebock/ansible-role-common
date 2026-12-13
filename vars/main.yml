@@ -8,6 +8,8 @@ _common_requirements:
     - net-tools
   Alpine:
     - net-tools
+  Archlinux:
+    - inetutils
   CentOS:
     - dbus
 
